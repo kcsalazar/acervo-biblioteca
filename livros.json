@@ -1,0 +1,112 @@
+{
+    "5373200699": {
+        "titulo": "A Vida Invisível de Addie Larue",
+        "autor": "V.E. Schwab",
+        "ano": 2020,
+        "genero": "Fantasia",
+        "status": "Disponível",
+        "capa": "Capas/A vida invisivel addie larue.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "6076091689": {
+        "titulo": "O Iluminado",
+        "autor": "Stephen King",
+        "ano": 1977,
+        "genero": "Fantasia",
+        "status": "Emprestado",
+        "capa": "Capas/O Iluminado - capa branca.jpg",
+        "emprestado_para_id": "1990",
+        "emprestado_para_nome": "hendrik"
+    },
+    "7141974983": {
+        "titulo": "Frankenstein",
+        "autor": "Marry Shelley",
+        "ano": 1818,
+        "genero": "Ficção Científica",
+        "status": "Disponível",
+        "capa": "Capas/Frankenstein.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "3796812130": {
+        "titulo": "Recursão",
+        "autor": "Blake Crouch",
+        "ano": 2020,
+        "genero": "Ficção Científica",
+        "status": "Disponível",
+        "capa": "Capas/Recursão.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "5020131951": {
+        "titulo": "A Menina que Roubava Livros",
+        "autor": "Markus Zusak",
+        "ano": 2005,
+        "genero": "Drama",
+        "status": "Disponível",
+        "capa": "Capas/A menina que roubava livros.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "9949986930": {
+        "titulo": "Corte de Chamas Prateadas",
+        "autor": "Sarah J. Maas",
+        "ano": 2021,
+        "genero": "Fantasia",
+        "status": "Disponível",
+        "capa": "Capas/Corte de chamas prateadas.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "5042793145": {
+        "titulo": "Harry Potter e a Pedra Filosofal",
+        "autor": "J.K. Rowling",
+        "ano": 1997,
+        "genero": "Fantasia",
+        "status": "Emprestado",
+        "capa": "Capas/Harry Potter e a Pedra Filosofal - capa vermelha.jpg",
+        "emprestado_para_id": "666666",
+        "emprestado_para_nome": "João Pedro"
+    },
+    "8178934605": {
+        "titulo": "Uma Vida Pequena",
+        "autor": "Hanya Yanagihara",
+        "ano": 2015,
+        "genero": "Drama",
+        "status": "Disponível",
+        "capa": "Capas/Uma Vida Pequena.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "6843276507": {
+        "titulo": "Battle Royale",
+        "autor": "Koushun Takami",
+        "ano": 1999,
+        "genero": "Distopia",
+        "status": "Disponível",
+        "capa": "Capas/Battle Royale.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "4835318483": {
+        "titulo": "It: A Coisa",
+        "autor": "Stephen King",
+        "ano": 1986,
+        "genero": "Terror/Horror",
+        "status": "Disponível",
+        "capa": "Capas/It- a coisa.jpg",
+        "emprestado_para_id": "",
+        "emprestado_para_nome": ""
+    },
+    "9759581091": {
+        "titulo": "A Revolução dos Bichos",
+        "autor": "George Orwell",
+        "ano": 1945,
+        "genero": "Distopia",
+        "status": "Emprestado",
+        "capa": "Capas/A Revolução dos Bichos.jpg",
+        "emprestado_para_id": "20242024",
+        "emprestado_para_nome": "Dierone"
+    }
+}
