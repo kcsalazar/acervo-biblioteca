@@ -1,6 +1,6 @@
 # Acervo — Sistema de Biblioteca
 
-Aplicação desktop em Python (`tkinter`) para gerenciamento de acervo de livros, controle de empréstimos e devoluções, cadastro de leitores, histórico de movimentações e emissão de relatório do catálogo. Projeto desenvolvido para a disciplina de **Análise de Algoritmos**.
+Aplicação desktop em Python (`tkinter`) para gerenciamento de acervo de livros, controle de empréstimos e devoluções, cadastro de leitores, histórico de movimentações e emissão de relatório do catálogo. Projeto desenvolvido para a disciplina de **Algoritmos e Programação**.
 
 ## Funcionalidades
 
